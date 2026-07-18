@@ -32,7 +32,7 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "category": "Graphics",
+    "category": "GraphicsAndDesign",
     "shortDescription": "Une œuvre d'art HD en fond d'écran chaque jour.",
     "longDescription": "ArtWallpaper change votre fond d'écran chaque jour avec une œuvre d'art haute définition issue de collections de musées publics (Met, Art Institute of Chicago, Cleveland).",
     "icon": [
