@@ -1,0 +1,42 @@
+[package]
+name = "artwallpaper-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Cœur métier (portable) d'ArtWallpaper : musées, qualité, cache, diversité, moteur quotidien."
+
+[lib]
+name = "artwallpaper_core"
+path = "src/lib.rs"
+
+[dependencies]
+tokio = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+image = { workspace = true }
+chrono = { workspace = true }
+rand = { workspace = true }
+directories = { workspace = true }
+tracing = { workspace = true }
+async-trait = { workspace = true }
+futures-util = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_System_Com",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "macros", "test-util"] }
+tempfile = "3"
+wiremock = "0.6"
+filetime = "0.2"
+async-trait = { workspace = true }

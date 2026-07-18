@@ -1,0 +1,22 @@
+[package]
+name = "artwallpaper-daily"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Job headless d'ArtWallpaper : applique l'œuvre du jour puis rend la main (déclenché par le planificateur de l'OS)."
+
+[[bin]]
+name = "artwallpaper-daily"
+path = "src/main.rs"
+
+[dependencies]
+artwallpaper-core = { path = "../core" }
+tokio = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+notify-rust = "4"

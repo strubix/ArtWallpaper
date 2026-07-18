@@ -1,0 +1,19 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock.orig
+
+# Tauri (fichiers générés)
+/src-tauri/gen
+/src-tauri/target
+
+# Frontend
+/ui/node_modules
+/ui/dist
+/ui/.vite
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+.env

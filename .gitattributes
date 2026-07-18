@@ -1,0 +1,10 @@
+# Normalise toutes les fins de ligne en LF (repo cross-platform + CI Linux/macOS).
+* text=auto eol=lf
+
+# Fichiers binaires : jamais de conversion.
+*.png binary
+*.ico binary
+*.icns binary
+*.jpg binary
+*.jpeg binary
+*.lockb binary
